@@ -86,19 +86,6 @@ I design automation-first, cost-aware, secure systems — and turn them into pro
 
 ---
 
-## 📌 Featured Projects
-
-| Project | What it is | Stack |
-|---------|------------|-------|
-| **[langchain-on-k8s](https://github.com/tharindukavinda434/langchain-on-k8s)** | Production LLM platform on Kubernetes | RAG · LangGraph · Istio · KEDA · Grafana |
-| **[rag-on-k8s](https://github.com/tharindukavinda434/rag-on-k8s)** | RAG pipeline running on Kubernetes | Python · k8s · Vector DB |
-| **[llms-on-kubernetes](https://github.com/tharindukavinda434/llms-on-kubernetes)** | Self-hosted LLMs on k8s | Shell · k8s · GPU scheduling |
-| **[tencent-cloud-labs](https://github.com/tharindukavinda434/tencent-cloud-labs)** | 47 hands-on labs + AWS↔Tencent service mapping | Multi-cloud · IaC |
-| **[meritjar](https://github.com/tharindukavinda434/meritjar)** | Good-deed journal — serverless backend | SAM · Lambda · DynamoDB · Cognito |
-| **[microservices-demo](https://github.com/tharindukavinda434/microservices-demo)** | Microservices reference architecture | TypeScript · Containers |
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
